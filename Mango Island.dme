@@ -1,0 +1,33 @@
+// DM Environment file for Mango Island.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: 
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "aTV.dm"
+#include "buildable turf.dm"
+#include "captain 1.dm"
+#include "captain 2.dm"
+#include "captain 4.dm"
+#include "captain 5.dm"
+#include "casino.dm"
+#include "Dock 3.dm"
+#include "Dock 4.dm"
+#include "Dock 5.dm"
+#include "dock.dm"
+#include "hhhh.dm"
+#include "Mango Island.dm"
+#include "npcs.dm"
+#include "mango .dmp"
+// END_INCLUDE
